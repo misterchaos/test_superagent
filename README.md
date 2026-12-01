@@ -10,3 +10,11 @@ Run it with:
 ```bash
 python3 hello.py
 ```
+
+## Tests
+
+Run the tests with:
+
+```bash
+python3 -m unittest
+```
